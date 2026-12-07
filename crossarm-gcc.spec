@@ -11,7 +11,7 @@ Summary(pt_BR.UTF-8):	Utilitários para desenvolvimento de binários da GNU - AR
 Summary(tr.UTF-8):	GNU geliştirme araçları - ARM gcc
 Name:		crossarm-gcc
 Version:	15.3.0
-Release:	2
+Release:	3
 Epoch:		1
 License:	GPL
 Group:		Development/Languages
@@ -21,7 +21,7 @@ URL:		http://gcc.gnu.org/
 BuildRequires:	autoconf >= 2.64
 BuildRequires:	automake >= 1:1.11.1
 BuildRequires:	bison
-BuildRequires:	crossarm-binutils >= 2.30
+BuildRequires:	crossarm-binutils >= 2.46-2
 BuildRequires:	flex >= 2.5.4
 BuildRequires:	gmp-devel >= 4.3.2
 BuildRequires:	isl-devel >= 0.15
@@ -32,7 +32,7 @@ BuildRequires:	tar >= 1:1.22
 BuildRequires:	xz
 BuildRequires:	zlib-devel
 BuildRequires:	zstd-devel
-Requires:	crossarm-binutils >= 2.30
+Requires:	crossarm-binutils >= 2.46-2
 Requires:	gcc-dirs
 Requires:	gmp >= 4.3.2
 Requires:	isl >= 0.15
@@ -41,7 +41,7 @@ Requires:	mpfr >= 3.1.0
 ExcludeArch:	%{arm}
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
-%define		target		arm-linux-gnueabi
+%define		target		arm-pld-linux-gnueabi
 %define		arch		%{_prefix}/%{target}
 %define		gccarch		%{_libdir}/gcc/%{target}
 %define		gcclib		%{gccarch}/%{version}
